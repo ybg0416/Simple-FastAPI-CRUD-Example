@@ -46,5 +46,5 @@ uvicorn app.main:app --reload
 docker-compose up --build -d
 
 # db only
-docker run -e POSTGRES_PASSWORD=postgres -e POSTGRES_USER=postgres -e POSTGRES_DATABASE=postgres -e -p 5432:5432 --name postgres -d postgres
+docker run -e POSTGRES_PASSWORD=postgres -e POSTGRES_USER=postgres -e POSTGRES_DB=postgres -p 5432:5432 --name postgres -d postgres
 ```
